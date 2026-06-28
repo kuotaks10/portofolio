@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raka Izza Sabilillah | Ringkasan Perjalanan Hidup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans">
+
+    <!-- HEADER & NAVBAR (sama seperti sebelumnya) -->
+    <header class="header-bg text-white py-8">
+        <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-white/20 backdrop-blur-md rounded-2xl flex items-center justify-center text-3xl shadow-inner">👨‍💻</div>
+                <div>
+                    <h1 class="text-3xl font-bold tracking-tight">Raka Izza Sabilillah</h1>
+                    <p class="text-indigo-200 text-sm -mt-1">Information Technology Education Student</p>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-lg">
+                <a href="#home" onclick="navigateToSection('home')" class="nav-link text-white font-medium flex items-center gap-2"><i class="fas fa-home"></i> HOME</a>
+                <a href="#cv" onclick="navigateToSection('cv')" class="nav-link text-white font-medium flex items-center gap-2"><i class="fas fa-file-alt"></i> CV</a>
+                <a href="#mengapa" onclick="navigateToSection('mengapa')" class="nav-link text-white font-medium flex items-center gap-2"><i class="fas fa-question-circle"></i> MENGAPA</a>
+            </div>
+            <button onclick="toggleMobileMenu()" class="md:hidden text-3xl"><i class="fas fa-bars"></i></button>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-white/10 backdrop-blur-lg mt-4 mx-6 rounded-3xl py-6 px-8 text-white">
+            <a href="#home" onclick="navigateToSection('home');toggleMobileMenu()" class="flex items-center gap-3 py-4 text-xl border-b border-white/20">🏠 HOME</a>
+            <a href="#cv" onclick="navigateToSection('cv');toggleMobileMenu()" class="flex items-center gap-3 py-4 text-xl border-b border-white/20">📄 CV</a>
+            <a href="#mengapa" onclick="navigateToSection('mengapa');toggleMobileMenu()" class="flex items-center gap-3 py-4 text-xl">❓ MENGAPA</a>
+        </div>
+    </header>
+
+    <nav class="sticky top-0 z-50 bg-white shadow-xl border-b">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center text-xl font-semibold text-indigo-700"><span class="text-2xl mr-1"></span> Ringkasan Perjalanan Hidup</div>
+                <div class="hidden md:flex items-center gap-8 text-sm uppercase tracking-widest font-medium">
+                    <a onclick="navigateToSection('home')" class="nav-link cursor-pointer flex items-center hover:text-indigo-600">HOME</a>
+                    <a onclick="navigateToSection('cv')" class="nav-link cursor-pointer flex items-center hover:text-indigo-600">CV</a>
+                    <a onclick="navigateToSection('mengapa')" class="nav-link cursor-pointer flex items-center hover:text-indigo-600">MENGAPA</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="https://www.linkedin.com/in/raka-izza-sabilillah-3657b2316/" target="_blank" class="flex items-center bg-indigo-700 text-white px-5 py-2 rounded-2xl text-sm font-medium hover:bg-indigo-800"><i class="fab fa-linkedin mr-2"></i> LinkedIn</a>
+                    <div class="text-xs text-gray-500">Surabaya, Jawa Timur</div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero-bg min-h-screen flex items-center relative">
+        <div class="max-w-5xl mx-auto px-6 text-white">
+            <div class="max-w-2xl">
+                <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-xl px-6 py-3 rounded-3xl text-sm font-medium mb-6">
+                    <div class="w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
+                    Halo, Selamat Datang di Website Saya!
+                </div>
+                <h1 class="text-7xl md:text-8xl font-bold leading-none tracking-tighter mb-6 section-title">Raka Izza Sabilillah</h1>
+                <p class="text-3xl md:text-4xl text-white/90 mb-8 font-light">Mahasiswa Pendidikan Teknologi Informasi • Founder SEKEDAR PODCAST • Event Organizer &amp; Public Speaker</p>
+                <div class="prose prose-invert text-xl max-w-md mb-12">
+                    <p class="text-white/90">Mahasiswa PTI UNESA angkatan 2024 dengan NIM 24050974140.</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a onclick="navigateToSection('cv')" class="inline-flex items-center bg-white text-indigo-700 px-8 py-4 rounded-3xl font-semibold text-lg hover:scale-105 shadow-2xl">Lihat CV Saya <i class="fas fa-arrow-right ml-3"></i></a>
+                    <a onclick="navigateToSection('mengapa')" class="inline-flex items-center border-2 border-white text-white px-8 py-4 rounded-3xl font-semibold text-lg hover:bg-white/10">Kenapa Desain Ini?</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV SECTION (Hanya CV Klasik) -->
+    <section id="cv" class="py-24 bg-gradient-to-b from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-baseline mb-12">
+                <div>
+                    <span class="px-4 py-2 bg-indigo-100 text-indigo-700 text-sm font-semibold rounded-3xl">CV / RINGKASAN HIDUP</span>
+                    <h2 class="text-5xl font-bold section-title mt-3">Data Diri &amp; Riwayat</h2>
+                </div>
+            </div>
+
+            <div class="cv-card bg-white rounded-3xl p-10 grid md:grid-cols-12 gap-10">
+                <div class="md:col-span-7">
+                    <h1 class="text-6xl font-bold text-indigo-700 mb-2">Raka Izza Sabilillah</h1>
+                    <p class="text-2xl text-gray-500 mb-8">NIM 24050974140 • PTI 2024E</p>
+                    
+                    <div class="bg-gray-50 rounded-3xl p-8 mb-10">
+                        <h3 class="uppercase text-xs font-semibold tracking-widest text-gray-500 mb-6">Data Diri Lengkap</h3>
+                        <div class="grid grid-cols-2 gap-x-12 gap-y-6 text-base">
+                            <div><span class="block text-xs text-gray-400">Alamat</span><span class="font-medium">Surabaya, Jawa Timur, Indonesia</span></div>
+                            <div><span class="block text-xs text-gray-400">Tempat, Tanggal Lahir</span><span class="font-medium">Surabaya, 3 Januari 2006</span></div>
+                            <div><span class="block text-xs text-gray-400">Program Studi</span><span class="font-medium">Pendidikan Teknologi Informasi</span></div>
+                            <div><span class="block text-xs text-gray-400">Universitas</span><span class="font-medium">Universitas Negeri Surabaya (UNESA)</span></div>
+                            <div><span class="block text-xs text-gray-400">LinkedIn</span><a href="https://www.linkedin.com/in/raka-izza-sabilillah-3657b2316/" target="_blank" class="text-indigo-600 hover:underline">linkedin.com/in/raka-izza-sabilillah</a></div>
+                            <div><span class="block text-xs text-gray-400">Status</span><span class="font-medium">Mahasiswa Aktif • Semester 4</span></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-10">
+                        <h3 class="uppercase text-xs font-semibold tracking-widest text-gray-500 mb-6 flex items-center gap-2"><i class="fas fa-graduation-cap"></i> RIWAYAT SEKOLAH</h3>
+                        <div class="space-y-8">
+                            <div class="flex gap-6">
+                                <div class="text-right w-28 shrink-0"><div class="font-bold text-xl">2024 – Sekarang</div><div class="text-xs text-gray-400">Universitas</div></div>
+                                <div><div class="font-semibold text-xl">Pendidikan Teknologi Informasi</div><div class="text-gray-600">Universitas Negeri Surabaya (UNESA)</div></div>
+                            </div>
+                            <div class="flex gap-6 opacity-75">
+                                <div class="text-right w-28 shrink-0"><div class="font-bold text-xl">2021 - 2024</div><div class="text-xs text-gray-400">SMA</div></div>
+                                <div><div class="font-semibold text-xl">SMA 17 Agustus 1945 Surabaya</div><div class="text-gray-600">Matematika &amp; IPA</div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="uppercase text-xs font-semibold tracking-widest text-gray-500 mb-6 flex items-center gap-2"><i class="fas fa-map-marker-alt"></i> RIWAYAT TEMPAT TINGGAL</h3>
+                        <div class="flex items-start gap-6 bg-gray-50 rounded-3xl p-8">
+                            <div class="text-4xl">📍</div>
+                            <div>
+                                <div class="font-semibold">Surabaya, Jawa Timur</div>
+                                <p class="text-gray-600 text-sm">Tempat tinggal sejak lahir hingga sekarang.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FOTO -->
+                <div class="md:col-span-5 flex flex-col">
+                    <div class="flex-1 flex items-center justify-center bg-gradient-to-br from-indigo-50 to-violet-100 rounded-3xl p-8">
+                        <div class="text-center">
+                            <img src="foto/IMG_3176 (1).JPG" alt="Raka Izza Sabilillah" class="w-80 h-80 object-cover rounded-3xl shadow-2xl ring-8 ring-white mx-auto">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 grid md:grid-cols-2 gap-10">
+                <!-- Pengalaman Organisasi -->
+                <div class="bg-white rounded-3xl p-10 shadow-xl">
+                    <h3 class="uppercase text-xs font-semibold tracking-widest text-gray-500 mb-6 flex items-center gap-2"><i class="fas fa-users"></i> PENGALAMAN ORGANISASI</h3>
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <div class="text-right w-28 shrink-0"><div class="font-bold text-xl">2021 - 2023</div><div class="text-xs text-gray-400">Founder</div></div>
+                            <div><div class="font-semibold text-xl">Founder &amp; Chairman SEKEDAR PODCAST</div><p class="text-gray-600">Podcast edukasi. Mengelola konten, public speaking, dan event.</p></div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="text-right w-28 shrink-0"><div class="font-bold text-xl">2023 - 2024</div><div class="text-xs text-gray-400">Head of Ticketing</div></div>
+                            <div><div class="font-semibold text-xl">ULTRAS SMATAG MADNESS</div><p class="text-gray-600">Negosiasi harga tiket. Mengelola penjualan tiket, dan memantau administrasi keuangan.</p></div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="text-right w-28 shrink-0"><div class="font-bold text-xl">2025 – Sekarang</div><div class="text-xs text-gray-400">Ketua Umum</div></div>
+                            <div><div class="font-semibold text-xl">Casual Informatics </div><p class="text-gray-600">Mengoordinasi massa dan aksi tribun. Bertanggung jawab atas strategi dukungan, kreativitas, dan solidaritas supporter.</p></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Penghargaan -->
+                <div class="bg-white rounded-3xl p-10 shadow-xl">
+                    <h3 class="uppercase text-xs font-semibold tracking-widest text-gray-500 mb-6 flex items-center gap-2"><i class="fas fa-trophy"></i> PENGHARGAAN</h3>
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-award text-4xl text-amber-500 mt-1"></i>
+                            <div>
+                                <p class="font-semibold text-lg">Peserta terbaik</p>
+                                <p class="text-sm text-gray-600">Jago MC Suara Surabaya Academy </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-award text-4xl text-amber-500 mt-1"></i>
+                            <div>
+                                <p class="font-semibold text-lg">Peserta Teraktif</p>
+                                <p class="text-sm text-gray-600">LKMM TD TEKNIK INFORMATIKA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mengapa" class="py-24 bg-slate-950 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-5">
+                    <span class="px-5 py-2 rounded-3xl bg-white/10 text-white/70 text-sm">KENAPA DESAIN INI?</span>
+                    <h2 class="text-5xl font-bold section-title mt-6 leading-none">Penjelasan Pilihan Desain</h2>
+                </div>
+                <div class="md:col-span-7 grid md:grid-cols-3 gap-8">
+                    <div class="bg-white/10 hover:bg-white/15 backdrop-blur-xl rounded-3xl p-8 border border-white/20">
+                        <div class="w-14 h-14 bg-gradient-to-br from-indigo-400 to-violet-500 rounded-2xl flex items-center justify-center text-3xl mb-6">🎨</div>
+                        <h3 class="font-semibold text-2xl mb-3">Pemilihan Warna</h3>
+                        <p class="text-white/80">Warna indigo melambangkan kecerdasan dan profesionalisme di dunia IT.</p>
+                    </div>
+                    <div class="bg-white/10 hover:bg-white/15 backdrop-blur-xl rounded-3xl p-8 border border-white/20">
+                        <div class="w-14 h-14 bg-gradient-to-br from-amber-400 to-orange-500 rounded-2xl flex items-center justify-center text-3xl mb-6">𝐀</div>
+                        <h3 class="font-semibold text-2xl mb-3">Pemilihan Font</h3>
+                        <p class="text-white/80">Inter (modern &amp; mudah dibaca) dan Playfair Display untuk heading elegan.</p>
+                    </div>
+                    <div class="bg-white/10 hover:bg-white/15 backdrop-blur-xl rounded-3xl p-8 border border-white/20">
+                        <div class="w-14 h-14 bg-gradient-to-br from-rose-400 to-pink-500 rounded-2xl flex items-center justify-center text-3xl mb-6">📸</div>
+                        <h3 class="font-semibold text-2xl mb-3">Kenapa Foto Ini?</h3>
+                        <p class="text-white/80">Foto ini menunjukkan saya sedang public speaking — mencerminkan energi dan passion saya.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer text-white py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-center md:text-right mt-8 md:mt-0">
+                    <p class="text-white/60 text-sm">© Raka Izza Sabilillah</p>
+                </div>
+                <div class="flex gap-6 text-2xl mt-8 md:mt-0">
+                    <a href="https://www.linkedin.com/in/raka-izza-sabilillah-3657b2316/" target="_blank" class="hover:text-indigo-300"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function navigateToSection(section) {
+            document.getElementById(section).scrollIntoView({ behavior: 'smooth' });
+        }
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+        window.onload = () => console.log('%c✅ CV sudah dipisah! Pengalaman Organisasi & Penghargaan ada di bawah CV.', 'color:#4f46e5; font-weight:bold');
+    </script>
+</body>
+</html>

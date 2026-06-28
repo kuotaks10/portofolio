@@ -1,0 +1,56 @@
+
+
+:root {
+    --favorite-color: #4f46e5;
+}
+
+* {
+    transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+}
+
+.header-bg {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    box-shadow: 0 10px 15px -3px rgb(79 70 229);
+}
+
+.hero-bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)), 
+                     url('../IMG_1211.jpg');     /* ← Ini yang benar */
+    background-size: cover;
+    background-position: center 30%;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.nav-link {
+    position: relative;
+}
+
+.nav-link:after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: -2px;
+    left: 0;
+    background-color: #fff;
+}
+
+.nav-link:hover:after,
+.nav-link.active:after {
+    width: 100%;
+}
+
+.section-title {
+    font-family: 'Playfair Display', sans-serif;
+}
+
+.cv-card {
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+
+.footer {
+    background: linear-gradient(to right, #1e2937, #334155);
+}
